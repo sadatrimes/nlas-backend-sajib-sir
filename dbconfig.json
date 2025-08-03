@@ -1,0 +1,30 @@
+{
+    "default":{
+        "ENGINE": "django.db.backends.mysql",
+        "NAME": "weather_api",
+        "HOST": "/var/run/mysqld/mysqld.sock",
+        "PORT": "3306",
+        "USER": "rimes",
+        "PASSWORD": "rimesr230@#$%"
+
+    },
+
+    "weather_api": {
+        "ENGINE": "django.db.backends.mysql",
+        "NAME": "weather_api",
+        "HOST": "/var/run/mysqld/mysqld.sock",
+        "PORT": "3306",
+        "USER": "rimes",
+        "PASSWORD": "rimesr230@#$%"
+    },
+
+    "observed_db": {
+        "ENGINE": "django.db.backends.mysql", 
+        "NAME": "bmd_observed", 
+        "HOST": "/var/run/mysqld/mysqld.sock",
+        "PORT": "3306",
+        "USER": "rimes",
+        "PASSWORD": "rimesr230@#$%"
+    }
+    
+}

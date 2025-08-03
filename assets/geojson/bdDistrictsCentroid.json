@@ -1,0 +1,514 @@
+[
+    {
+        "district_id": 1,
+        "District": "Bagerhat",
+        "centroid": [
+            22.3395572449973,
+            89.73812556175159
+        ]
+    },
+    {
+        "district_id": 2,
+        "District": "Bandarban",
+        "centroid": [
+            21.80626187451444,
+            92.36666274407752
+        ]
+    },
+    {
+        "district_id": 3,
+        "District": "Barguna",
+        "centroid": [
+            22.13059568301877,
+            90.1109033732189
+        ]
+    },
+    {
+        "district_id": 4,
+        "District": "Barishal",
+        "centroid": [
+            22.817398134291523,
+            90.36749520448484
+        ]
+    },
+    {
+        "district_id": 5,
+        "District": "Bhola",
+        "centroid": [
+            22.33764107388579,
+            90.7608724148232
+        ]
+    },
+    {
+        "district_id": 6,
+        "District": "Bogura",
+        "centroid": [
+            24.82385694600046,
+            89.38152179756598
+        ]
+    },
+    {
+        "district_id": 7,
+        "District": "Brahmanbaria",
+        "centroid": [
+            23.952356980661612,
+            91.08637085324561
+        ]
+    },
+    {
+        "district_id": 8,
+        "District": "Chandpur",
+        "centroid": [
+            23.260776393059082,
+            90.75251798847316
+        ]
+    },
+    {
+        "district_id": 9,
+        "District": "Chattogram",
+        "centroid": [
+            22.449353844485895,
+            91.80775323316198
+        ]
+    },
+    {
+        "district_id": 10,
+        "District": "Chuadanga",
+        "centroid": [
+            23.607757010885873,
+            88.8507790293825
+        ]
+    },
+    {
+        "district_id": 11,
+        "District": "Cumilla",
+        "centroid": [
+            23.43626241526725,
+            91.03668601483486
+        ]
+    },
+    {
+        "district_id": 12,
+        "District": "Cox's Bazar",
+        "centroid": [
+            21.4693888594711,
+            92.07117436284035
+        ]
+    },
+    {
+        "district_id": 13,
+        "District": "Dhaka",
+        "centroid": [
+            23.78629581641917,
+            90.25397870174189
+        ]
+    },
+    {
+        "district_id": 14,
+        "District": "Dinajpur",
+        "centroid": [
+            25.62932640425464,
+            88.78949268865654
+        ]
+    },
+    {
+        "district_id": 15,
+        "District": "Faridpur",
+        "centroid": [
+            23.47821879997129,
+            89.84163893228502
+        ]
+    },
+    {
+        "district_id": 16,
+        "District": "Feni",
+        "centroid": [
+            22.99304467440389,
+            91.41550585479898
+        ]
+    },
+    {
+        "district_id": 17,
+        "District": "Gaibandha",
+        "centroid": [
+            25.29815936049473,
+            89.5086018537507
+        ]
+    },
+    {
+        "district_id": 18,
+        "District": "Gazipur",
+        "centroid": [
+            24.097949771378214,
+            90.44784293337594
+        ]
+    },
+    {
+        "district_id": 19,
+        "District": "Gopalganj",
+        "centroid": [
+            23.104777644088877,
+            89.90227111004339
+        ]
+    },
+    {
+        "district_id": 20,
+        "District": "Habiganj",
+        "centroid": [
+            24.367111926438238,
+            91.43247256476434
+        ]
+    },
+    {
+        "district_id": 21,
+        "District": "Joypurhat",
+        "centroid": [
+            25.092140217177178,
+            89.08565160291252
+        ]
+    },
+    {
+        "district_id": 22,
+        "District": "Jamalpur",
+        "centroid": [
+            24.972472699975047,
+            89.84906189101262
+        ]
+    },
+    {
+        "district_id": 23,
+        "District": "Jashore",
+        "centroid": [
+            23.089031947777237,
+            89.1773723783876
+        ]
+    },
+    {
+        "district_id": 24,
+        "District": "Jhalokati",
+        "centroid": [
+            22.5719353427821,
+            90.18669646844339
+        ]
+    },
+    {
+        "district_id": 25,
+        "District": "Jhenaidah",
+        "centroid": [
+            23.488482446550716,
+            89.09009622265722
+        ]
+    },
+    {
+        "district_id": 26,
+        "District": "Khagrachhari",
+        "centroid": [
+            23.16545217296357,
+            91.95339567109168
+        ]
+    },
+    {
+        "district_id": 27,
+        "District": "Khulna",
+        "centroid": [
+            22.4029682334314,
+            89.45141950285765
+        ]
+    },
+    {
+        "district_id": 28,
+        "District": "Kishoreganj",
+        "centroid": [
+            24.375517661692186,
+            90.9453231384322
+        ]
+    },
+    {
+        "district_id": 29,
+        "District": "Kurigram",
+        "centroid": [
+            25.7916118046323,
+            89.69749609374297
+        ]
+    },
+    {
+        "district_id": 30,
+        "District": "Kushtia",
+        "centroid": [
+            23.92224445339925,
+            89.02468547883052
+        ]
+    },
+    {
+        "district_id": 31,
+        "District": "Lakshmipur",
+        "centroid": [
+            22.851472226952634,
+            90.85392289105243
+        ]
+    },
+    {
+        "district_id": 32,
+        "District": "Lalmonirhat",
+        "centroid": [
+            26.062741802392434,
+            89.23838117373123
+        ]
+    },
+    {
+        "district_id": 33,
+        "District": "Madaripur",
+        "centroid": [
+            23.21729164660478,
+            90.16789211950135
+        ]
+    },
+    {
+        "district_id": 34,
+        "District": "Magura",
+        "centroid": [
+            23.44246058920824,
+            89.43642017853016
+        ]
+    },
+    {
+        "district_id": 35,
+        "District": "Manikganj",
+        "centroid": [
+            23.843231213671046,
+            89.95237693040501
+        ]
+    },
+    {
+        "district_id": 36,
+        "District": "Meherpur",
+        "centroid": [
+            23.793411322004573,
+            88.70990286615908
+        ]
+    },
+    {
+        "district_id": 37,
+        "District": "Maulvibazar",
+        "centroid": [
+            24.479133198775248,
+            91.91716417765471
+        ]
+    },
+    {
+        "district_id": 38,
+        "District": "Munshiganj",
+        "centroid": [
+            23.525018683810977,
+            90.42011839851736
+        ]
+    },
+    {
+        "district_id": 39,
+        "District": "Mymensingh",
+        "centroid": [
+            24.698270306539058,
+            90.43147747129966
+        ]
+    },
+    {
+        "district_id": 40,
+        "District": "Naogaon",
+        "centroid": [
+            24.899163973654804,
+            88.75418774877717
+        ]
+    },
+    {
+        "district_id": 41,
+        "District": "Narail",
+        "centroid": [
+            23.129351935462385,
+            89.58289575868696
+        ]
+    },
+    {
+        "district_id": 42,
+        "District": "Narayanganj",
+        "centroid": [
+            23.722507370756777,
+            90.58101895409203
+        ]
+    },
+    {
+        "district_id": 43,
+        "District": "Narsingdi",
+        "centroid": [
+            24.001594301551467,
+            90.77611993536142
+        ]
+    },
+    {
+        "district_id": 44,
+        "District": "Natore",
+        "centroid": [
+            24.379733509555,
+            89.08954187217476
+        ]
+    },
+    {
+        "district_id": 45,
+        "District": "Chapainawabganj",
+        "centroid": [
+            24.715018747209864,
+            88.26651266634964
+        ]
+    },
+    {
+        "district_id": 46,
+        "District": "Netrakona",
+        "centroid": [
+            24.870245000225097,
+            90.8476055024598
+        ]
+    },
+    {
+        "district_id": 47,
+        "District": "Nilphamari",
+        "centroid": [
+            26.02428222078869,
+            88.93215896807475
+        ]
+    },
+    {
+        "district_id": 48,
+        "District": "Noakhali",
+        "centroid": [
+            22.662450990104233,
+            91.13088948048319
+        ]
+    },
+    {
+        "district_id": 49,
+        "District": "Pabna",
+        "centroid": [
+            24.052504757826014,
+            89.38804649858842
+        ]
+    },
+    {
+        "district_id": 50,
+        "District": "Panchagarh",
+        "centroid": [
+            26.28523276159873,
+            88.58139440559019
+        ]
+    },
+    {
+        "district_id": 51,
+        "District": "Patuakhali",
+        "centroid": [
+            22.160024024729466,
+            90.40827945705875
+        ]
+    },
+    {
+        "district_id": 52,
+        "District": "Pirojpur",
+        "centroid": [
+            22.53215758367785,
+            89.99571574088701
+        ]
+    },
+    {
+        "district_id": 53,
+        "District": "Rajshahi",
+        "centroid": [
+            24.46511683782822,
+            88.6539772297155
+        ]
+    },
+    {
+        "district_id": 54,
+        "District": "Rajbari",
+        "centroid": [
+            23.72695776626481,
+            89.5642564223685
+        ]
+    },
+    {
+        "district_id": 55,
+        "District": "Rangamati",
+        "centroid": [
+            22.829732157611524,
+            92.28227266441603
+        ]
+    },
+    {
+        "district_id": 56,
+        "District": "Rangpur",
+        "centroid": [
+            25.6492309227235,
+            89.2395437131957
+        ]
+    },
+    {
+        "district_id": 57,
+        "District": "Shariatpur",
+        "centroid": [
+            23.24299338563879,
+            90.4185514371011
+        ]
+    },
+    {
+        "district_id": 58,
+        "District": "Satkhira",
+        "centroid": [
+            22.314637119802676,
+            89.14517252959114
+        ]
+    },
+    {
+        "district_id": 59,
+        "District": "Sirajganj",
+        "centroid": [
+            24.390987747137544,
+            89.60242914153058
+        ]
+    },
+    {
+        "district_id": 60,
+        "District": "Sherpur",
+        "centroid": [
+            25.08176828133535,
+            90.07729329778321
+        ]
+    },
+    {
+        "district_id": 61,
+        "District": "Sunamganj",
+        "centroid": [
+            24.9378374489077,
+            91.34908524603182
+        ]
+    },
+    {
+        "district_id": 62,
+        "District": "Sylhet",
+        "centroid": [
+            24.9185884706036,
+            91.99073461956556
+        ]
+    },
+    {
+        "district_id": 63,
+        "District": "Tangail",
+        "centroid": [
+            24.355651324141146,
+            90.00140401008191
+        ]
+    },
+    {
+        "district_id": 64,
+        "District": "Thakurgaon",
+        "centroid": [
+            25.990040461486206,
+            88.34818292444173
+        ]
+    }
+]

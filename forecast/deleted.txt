@@ -1,0 +1,72 @@
+        # start_date=datetime.strptime(self.kwargs['start_date'],"%Y-%m-%d")
+        # end_date= datetime.strptime(self.kwargs['end_date'],"%Y-%m-%d") 
+
+        # print('Start Date: ', start_date, 'End Date: ',end_date)
+
+        # dateInput,stepStart,stepEnd,last_update_date=returnDate()
+        # last_update_date = last_update_date[0]
+
+        # start_date = last_update_date-timedelta(days=7)
+        # end_date = last_update_date-timedelta(days=0)
+
+        # print('Last Update Date in Daily Forecast Date Range Vieweset: ', start_date)
+
+#         thi_values = defaultdict(dict)
+
+#         max_amounts_per_date = (
+#             ApisUpazilaForecastDaily.objects
+#             .filter(
+#                 parameter_id=10,
+#                 forecast_date__range=[start_date, end_date]
+#                 )
+#             .values('forecast_date')  # Group by transaction_date
+#             .annotate(val_min__max=Max('val_min'))  # Annotate with the maximum amount
+#             .order_by('forecast_date')  # Optional: order by date
+# )
+
+#         for entry in max_amounts_per_date:
+#             thi_values[entry['forecast_date'].strftime("%Y-%m-%d")]=entry['val_min__max']
+#             print(f"Date: {entry['forecast_date']}, Max Amount: {entry['val_min__max']}")
+
+
+
+
+
+
+
+
+
+        # parameter_dict={
+        #     1:'rf',
+        #     2:'temp',
+        #     3:'rh',
+        #     4:'tempdew',
+        #     5:'smois',
+        #     6:'windspeed',
+        #     7:'winddir',
+        #     8:'cldcvr',
+        #     9:'windgust',
+        #     10:'thi',
+        #     11:'tempbc',
+        #     12:'thi_broilers',
+        #     13:'thi_layers'
+
+        #     }
+
+        # # for adm2_pcode, group in districtedGroupedDF:
+        # #     print(type(adm2_pcode))
+        # #     print(group)
+        # # print(districtedGroupedDF.get_group(int(district)))
+        # # print(new_df)
+        # # length = len(new_df)
+
+        # # print( set(districtedGroupedDF.adm2_pcode.to_list()))
+
+        # result=[]
+        # result_dict={
+        #     "district_id": next(iter(set(districtedGroupedDF.adm2_pcode.to_list()))),
+        #     "district_name": next(iter(set(districtedGroupedDF.district.to_list()))),
+        #     "from_date": next(iter(set(districtedGroupedDF.step_start.to_list()))),
+        #     'weather':[]
+        # }
+
